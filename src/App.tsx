@@ -559,7 +559,7 @@ export default function App() {
           </div>
 
           <div className="mt-6 text-center text-xs text-stone-500">
-            Créé par <span className="text-amber-400 font-semibold">Hylst - Geoffroy</span> avec l&apos;aide d&apos;une IA
+            Créé par <span className="text-amber-400 font-semibold">Hylst - Geoffroy</span> avec l&apos;aide d&apos;une IA. Graphismes générés par IA.
           </div>
         </motion.div>
       </div>
@@ -959,7 +959,7 @@ export default function App() {
       </div>
 
       <div className="relative z-10 mt-3 text-[10px] text-stone-600">
-        Hylst - Geoffroy avec l&apos;aide d&apos;une IA
+        Hylst - Geoffroy avec l&apos;aide d&apos;une IA. Graphismes générés par IA.
       </div>
 
       {/* Rules modal */}
